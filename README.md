@@ -1,5 +1,5 @@
 # Team members:
 
 
-* team member name 1
+* Yevhen Chernytskyi
 * team member name 2
