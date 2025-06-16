@@ -1,5 +1,6 @@
 # Team members:
 
 
-* team member name 1
-* team member name 2
+* Vishal Singh
+* Albin Parajuli
+* Mansan Silwal
