@@ -42,6 +42,23 @@ def main():
 
     # example to read the csv file
     athlete_bio_file = read_csv_file("olympic_athlete_bio.csv")
+    # read the other csv files
+    athlete_results = read_csv_file("olympic_athlete_event_results.csv")
+    countries = read_csv_file("olympics_country.csv")
+    games = read_csv_file("olympics_games.csv")
 
     # example to write the data back from csv file
     write_csv_file("new_olympic_athlete_bio.csv",athlete_bio_file)
+    # write the other csv files
+    write_csv_file("new_olympic_athlete_event_results.csv", athlete_results )
+    write_csv_file("new_olympics_country.csv", countries)
+    write_csv_file("new_olympics_games.csv", games)
+
+    # write summary of the data
+    medal_tally_header = [
+        "edition", "edition_id", "Country", "NOC",
+        "number_of_athletes", "gold_medal_count",
+        "silver_medal_count", "bronze_medal_count", "total_medals"
+    ]
+    write_csv_file("new_medal_tally.csv", [medal_tally_header])
+
