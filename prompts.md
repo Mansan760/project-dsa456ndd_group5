@@ -16,7 +16,9 @@ This file logs the tool/prompts you used and the results. A small note on whethe
 | AI tool name | prompt | result | alterations |
 |---|---|---|---|
 | Microsoft Copilot | write a function name to normalize where name formatting is not consistent | normalize_name(name) | can use to fix cases and insert space where required |
-| GH Copilot | how to check for duplicate rows by name and DOB across two CSV files | Suggested using nested loops and comparing strings | Used split(',') to read lines and match name+dob only |
+|GH CoPilot| can you format my markdown  | inserted missing spaces and formatting |  integrated formatting into the main file  |
+|Microsoft CoPilot| how to import another python file? | use import filename | used to import prototypes
+
 
 ---
 
