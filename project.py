@@ -50,7 +50,12 @@ def main():
     # example to write the data back from csv file
     write_csv_file("new_olympic_athlete_bio.csv",athlete_bio_file)
     # write the other csv files
+    if athlete_results:
+        athlete_results[0].append("age")  # Header
+        for row in athlete_results[1:]:
+            row.append("")  # Empty age
     write_csv_file("new_olympic_athlete_event_results.csv", athlete_results )
+    
     write_csv_file("new_olympics_country.csv", countries)
     write_csv_file("new_olympics_games.csv", games)
 
