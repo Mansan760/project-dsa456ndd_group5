@@ -17,12 +17,14 @@ This file logs the tool/prompts you used and the results.  A small note on wheth
 |   |   |   |   |
 
 
-## Team-Member2-Name
+## Team-Member2-Albin Parajuli
 
 
-|AI tool name|prompt | result | alterations |
-|---|---|---|---|
-|   |   |   |   |
+| AI tool name | prompt                                                                 | result                                | alterations                    |
+|--------------|------------------------------------------------------------------------|---------------------------------------|--------------------------------|
+| ChatGPT      | How to convert various date formats to dd-Mon-yyyy in Python           | Suggested using `datetime.strptime()` | Will use fallback for broken/missing |
+| ChatGPT      | How to clean CSV date ranges and format them as 'dd-Mon-yyyy to dd-Mon-yyyy' | Gave examples using split and join     | Will wrap into date_cleaner() function |
+
 
 ## Team-Member3-Name
 
