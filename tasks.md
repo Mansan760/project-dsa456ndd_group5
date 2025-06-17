@@ -83,54 +83,48 @@
 - Ensure consistent formatting in final `new_olympics_games.csv`.
 
 # Task 3: Adding Information
-
 ## Albin Parajuli: Age Calculation and Integration
-Focus: Add athlete ages to `olympic_athlete_event_results.csv` 
+Focus: Add athlete ages to olympic_athlete_event_results.csv
 Files Involved:
--olympic_athlete_event_results.csv
--olympic_athlete_bio.csv
--olympic_games.csv
-
+•	olympic_athlete_event_results.csv
+•	olympic_athlete_bio.csv
+•	olympic_games.csv
 Responsibilities:
--Load olympic_athlete_event_results.csv, olympic_athlete_bio.csv, and olympic_games.csv.
-
-For each event entry:
-  -Find athlete’s birthdate from olympic_athlete_bio.csv using athlete_id.
-  -Get the start date of the Olympics edition from olympic_games.csv using edition_id.
-  -Calculate age as of start date of the Olympics.
-        -If birthdate is during the Olympics, still  count as if birthday has occurred (i.e., subtract year only, no month/day comparison).
-  -Add new age column to the result.
-  -Append age to each record and save updated file as new_olympic_athlete_event_results.csv.
+•	Load olympic_athlete_event_results.csv, olympic_athlete_bio.csv, and olympic_games.csv.
+•	For each event entry:
+o	Find athlete’s birthdate from olympic_athlete_bio.csv using athlete_id.
+o	Get the start date of the Olympics edition from olympic_games.csv using edition_id.
+o	Calculate age as of start date of the Olympics.
+	If birthdate is during the Olympics, still count as if birthday has occurred (i.e., subtract year only, no month/day comparison).
+o	Add new age column to the result.
+•	Append age to each record and save updated file as new_olympic_athlete_event_results.csv.
 
 ## Vishal Singh: Add 2024 & 2026 Olympics to Games File
 Focus: Add missing Olympic editions
-File: `olympic_games.csv`
-
+File: olympic_games.csv
 Responsibilities:
--Append the following entries:
+•	Append the following entries:
 
-    edition_id,edition,city,country,start_date,end_date
-    2024,Games of the XXXIII Olympiad,Paris,France,26-Jul-2024,11-Aug-2024
-    2026,XXV Olympic Winter Games,Milano-Cortina,Italy,06-Feb-2026,22-Feb-2026
--Ensure consistent format for start_date and end_date → dd-Mon-yyyy
--Update and save the file as new_olympics_games.csv.
+edition_id,edition,city,country,start_date,end_date
+2024,Games of the XXXIII Olympiad,Paris,France,26-Jul-2024,11-Aug-2024
+2026,XXV Olympic Winter Games,Milano-Cortina,Italy,06-Feb-2026,22-Feb-2026
+•	Ensure consistent format for start_date and end_date → dd-Mon-yyyy
+•	Update and save the file as new_olympics_games.csv.
 
 ## Mansan Silwal: Generate Medal Summary File
 Focus: Create final summary of medals per country
-Output: `new_medal_tally.csv`
-
+Output: new_medal_tally.csv
 Responsibilities:
--Load new_olympic_athlete_event_results.csv and athlete bios (olympic_athlete_bio.csv)
+•	Load new_olympic_athlete_event_results.csv and athlete bios (olympic_athlete_bio.csv)
+•	For each edition and country (via NOC):
+o	Count:
+	Total number of unique athletes
+	Total gold, silver, and bronze medals
+o	Calculate total_medals = gold + silver + bronze
+o	Get edition and edition_id from olympic_games.csv
+o	Map each NOC to full Country name using olympics_country.csv
+•	Write data with columns in this exact order:
 
--For each edition and country (via NOC):
-
-  -Count:
-    -Total number of unique athletes
-    -Total gold, silver, and bronze medals
-    -Calculate total_medals = gold + silver + bronze
-    -Get edition and edition_id from `olympic_games.csv`
-    -Map each NOC to full Country name using olympics_country.csv
-
--Write data with columns in this exact order:
 edition,edition_id,Country,NOC,number_of_athletes,gold_medal_count,silver_medal_count,bronze_medal_count,total_medals
--Save as new_medal_tally.csv
+•	Save as new_medal_tally.csv
+
