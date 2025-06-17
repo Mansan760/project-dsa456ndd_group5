@@ -2,7 +2,7 @@
 
 # Task 1: Adding the Paris Data Olypics data
 
-## Member 1: Data Analysis & Athlete Bio Integration
+## Vishal Singh: Data Analysis & Athlete Bio Integration
 
 #### Focus: update `olympic_athlete_bio.csv`
 
@@ -12,7 +12,7 @@
 - Generate code for new athletes
 - append to main file and save `olympic_athlete_bio.csv`
 
-## Member 2: Event Results Integration
+## Albin Parajuli: Event Results Integration
 
 #### Focus: Merge data into `olympic_athlete_event_results.csv`
 
@@ -25,7 +25,7 @@
 - Append unique records
 - Save updated `olympic_athlete_event_results.csv`
 
-## Member 3: Country File Update & Integrity
+## Mansan Silwal: Country File Update & Integrity
 
 #### Focus: Update `olympics_country.csv` and verify overall dataset integrity
 
