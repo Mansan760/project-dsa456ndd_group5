@@ -1,56 +1,13 @@
-## Task 2: Cleaning the Data
+## Member 2: Event Results Integration  
+Name: Albin Parajuli
 
----
+#### Focus: Merge data into `olympic_athlete_event_results.csv`
 
-<<<<<<< HEAD
-### Vishal Singh: Cleaning `born` column in athletes file
-=======
-## Vishal Singh: Data Analysis & Athlete Bio Integration
->>>>>>> 3c82b03634b8752a2dd304cb8fc679c8cb04c6ce
-
-**File:** `paris/athletes.csv`  
-**Column:** `born`
-
-**Responsibilities:**
-- Detect and parse various date formats in the `born` column.
-- Convert all valid dates to the format: `dd-Mon-yyyy` (e.g., `25-Feb-2025`).
-- Replace any:
-  - Missing dates → with empty string.
-  - Incomplete dates (e.g., year-only or month-year) → leave empty or estimate reasonably.
-- Output cleaned data to `new_olympic_athlete_bio.csv`.
-
-<<<<<<< HEAD
----
-=======
-## Albin Parajuli: Event Results Integration
->>>>>>> 3c82b03634b8752a2dd304cb8fc679c8cb04c6ce
-
-### Albin Parajuli: Cleaning dates in `olympic_games.csv`
-
-**File:** `olympic_games.csv`  
-**Column(s):** date fields with inconsistent format
-
-<<<<<<< HEAD
-**Responsibilities:**
-- Identify and convert all date fields to the format `dd-Mon-yyyy`.
-- Fix partial or year-only entries by either:
-  - Estimating (if reasonable), or
-  - Leaving the field empty.
-- Ensure every date field matches the expected output format.
-- Save result as `new_olympics_games.csv`.
-=======
-## Mansan Silwal: Country File Update & Integrity
->>>>>>> 3c82b03634b8752a2dd304cb8fc679c8cb04c6ce
-
----
-
-### Mansan Silwal: Formatting competition date ranges
-
-**File:** `olympic_games.csv`  
-**Field:** date ranges like "yyyy-yyyy", "Feb–May", etc.
-
-**Responsibilities:**
-- Clean date ranges by converting them into: `dd-Mon-yyyy to dd-Mon-yyyy`
-- Handle inconsistent separators (e.g., `-`, `–`, `to`)
-- If either end of range is missing or invalid, set the whole field as empty.
-- Ensure consistent formatting in final `new_olympics_games.csv`.
+#### Responsibilities:
+- Load `paris/events.csv` and `olympic_athlete_event_results.csv`
+- Check `paris/events.csv` and validate event/sports names to use in main file
+- Refer to `paris/medallists.csv` to populate medal/pos fields
+- Use `paris/teams.csv` to identify `isTeamSport`
+- Generate unique result IDs
+- Append unique records
+- Save updated `olympic_athlete_event_results.csv`
