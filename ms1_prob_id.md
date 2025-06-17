@@ -1,44 +1,41 @@
-## Task 2: Cleaning the Data
+# Milestone 1 Problem Identification
 
----
+## what unknown wrong data is there?
 
-### Vishal Singh: Cleaning `born` column in athletes file
+- Some fields are inconsistent and not complete. ( Eg. missing BirthDates and missing height/weight)
+- There's some variation in static names, some include spelling mistakes, therefore, detecting duplicates can be harder
+- events could have different formatting than what is main dataset (`event` field)
+- Some countries or NOCs could be present in paris data but missing in `olympics_country.csv` 
 
-**File:** `paris/athletes.csv`  
-**Column:** `born`
+## how will wrong/unknown data be handled?
 
-**Responsibilities:**
-- Detect and parse various date formats in the `born` column.
-- Convert all valid dates to the format: `dd-Mon-yyyy` (e.g., `25-Feb-2025`).
-- Replace any:
-  - Missing dates → with empty string.
-  - Incomplete dates (e.g., year-only or month-year) → leave empty or estimate reasonably.
-- Output cleaned data to `new_olympic_athlete_bio.csv`.
+- Some missing fields will be left blank or marked NULL if not important
+- Incorrect formatted will be corrected where possible
+- For missing countries or NOCs, we could refer to `paris/nocs.csv` and then append them to `olympics_country.csv`
+- Unnecessary whitespace or case will be normalized to maintain consistency in data
+- Use of scripts to highlight missing rows
 
----
+## how will Paris data organized? How does this relate to the original data file?
 
-### Albin Parajuli: Cleaning dates in `olympic_games.csv`
+- Paris athletes will be compared against existing records in `olympic_athlete_bio.csv`.
+    - If new, then assigned new athlete_id and appended.
+- Paris events will be formatted to match `olympic_athlete_event_results.csv` and added only if not already present.
+- Validation for consistency
 
-**File:** `olympic_games.csv`  
-**Column(s):** Date fields with inconsistent format
+### how will you determine the duplicate athlete entries?
 
-**Responsibilities:**
-- Identify and convert all date fields to the format `dd-Mon-yyyy`.
-- Fix partial or year-only entries by either:
-  - Estimating (if reasonable), or
-  - Leaving the field empty.
-- Ensure every date field matches the expected output format.
-- Save result as `new_olympics_games.csv`.
+-  Primarly, check for `name` and `birth_date` from `paris/atheletes.csv` and compare with `olympic_athlete_bio.csv`
+- Normalization to reduce inconsistency and mismatch( upper case and lower cases)
+- if a match was found, reuse the existing id.
 
----
+## How will you be able to tell if your application was working?
 
-### Mansan Silwal: Formatting competition date ranges
+- by checking if all ID is consistent across files
+- check for `athlete_id` from  `olympic_athlete_event_results.csv` being present in `olympic_athlete_bio.csv`
+- All events and sports are present in events.csv, all NOCs in `olympics_country.csv`
+- Scripts to check for duplicates
+- Compare for before and after resuls correctly
 
-**File:** `olympic_games.csv`  
-**Field:** Date ranges like "yyyy-yyyy", "Feb–May", etc.
+## Are there specfic records that you can check?
 
-**Responsibilities:**
-- Clean date ranges by converting them into: `dd-Mon-yyyy to dd-Mon-yyyy`
-- Handle inconsistent separators (e.g., `-`, `–`, `to`)
-- If either end of range is missing or invalid, set the whole field as empty.
-- Ensure consistent formatting in final `new_olympics_games.csv`.
+- Yes
