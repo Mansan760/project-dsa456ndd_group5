@@ -83,28 +83,43 @@
 - Ensure consistent formatting in final `new_olympics_games.csv`.
 
 # Task 3: Adding Information
+
 ## Albin Parajuli: Age Calculation and Integration
+
 **Focus: Add athlete ages to olympic_athlete_event_results.csv**
+
 **Files Involved:**
+
 •	`olympic_athlete_event_results.csv`
 •	`olympic_athlete_bio.csv`
 •	`olympic_games.csv`
+
 **Responsibilities:**
 
 •	Load olympic_athlete_event_results.csv, olympic_athlete_bio.csv, and olympic_games.csv.
 
 •	For each event entry:
-o	Find athlete’s birthdate from olympic_athlete_bio.csv using athlete_id.
+
+o	Find athlete’s birthdate from olympic_athlete_bio.
+csv using athlete_id.
+
 o	Get the start date of the Olympics edition from olympic_games.csv using edition_id.
+
 o	Calculate age as of start date of the Olympics.
+
 -	If birthdate is during the Olympics, still count as if birthday has occurred (i.e., subtract year only, no month/day comparison).
+
 o	Add new age column to the result.
+
 •	Append age to each record and save updated file as new_olympic_athlete_event_results.csv.
 
 ## Vishal Singh: Add 2024 & 2026 Olympics to Games File
 **Focus: Add missing Olympic editions**
+
 **File:** `olympic_games.csv`
+
 **Responsibilities:**
+
 •	Append the following entries:
 
 edition_id,edition,city,country,start_date,end_date
@@ -116,19 +131,34 @@ edition_id,edition,city,country,start_date,end_date
 •	Update and save the file as new_olympics_games.csv.
 
 ## Mansan Silwal: Generate Medal Summary File
+
 **Focus: Create final summary of medals per country**
+
 Output: new_medal_tally.csv
+
 **Responsibilities:**
+
 •	Load 'new_olympic_athlete_event_results.csv' and athlete bios (olympic_athlete_bio.csv)
+
 •	For each edition and country (via NOC):
+
 o	Count:
+
 -Total number of unique athletes
+
 -Total gold, silver, and bronze medals
+
 o	Calculate total_medals = gold + silver + bronze
+
 o	Get edition and edition_id from olympic_games.csv
-o	Map each NOC to full Country name using olympics_country.csv
+
+o	Map each NOC to full Country name using 
+olympics_country.csv
+
 •	Write data with columns in this exact order:
 
+
 edition,edition_id,Country,NOC,number_of_athletes,gold_medal_count,silver_medal_count,bronze_medal_count,total_medals
+
 •	Save as new_medal_tally.csv
 
