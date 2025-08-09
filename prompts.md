@@ -37,3 +37,20 @@ This file logs the tool/prompts you used and the results. A small note on whethe
 |---|---|---|---|
 | GH Copilot | How to convert various date formats to dd-Mon-yyyy in Python | Suggested using `datetime.strptime()` | Will use fallback for broken/missing |
 | GH Copilot | How to clean ranges like yyyy–yyyy into 'dd-Mon-yyyy to dd-Mon-yyyy' | Suggested custom parser with strptime | Will convert only when both dates valid |
+
+# -Milestone 2
+
+## Mansan Silwal
+
+| AI tool name | prompt                                                              | result                           | alterations                                     |
+| ------------ | ------------------------------------------------------------------- | -------------------------------- | ----------------------------------------------- |
+| ChatGPT      | Draft ms2-analysis.md (assumptions, data structures, runtime)       | Got a template matching our repo | Tweaked wording to match our code & tasks       |
+| ChatGPT      | Implement CSV-only MS2 pipeline (games normalize, age, medal tally) | Provided project.py              | Kept built-ins only; adjusted header candidates |
+
+## Albin Parajuli
+| AI tool name | prompt                                             | result                                          | alterations                                               |
+| ------------ | -------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------- |
+| ChatGPT      | Add Paris merges: athletes/events/medallists/teams | Provided merge functions + team medal expansion | Kept defensive header lookups; minor edits after test run |
+
+
+
